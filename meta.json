@@ -2,7 +2,7 @@
   "product": "Optitex",
   "kind": "software",
   "install_url": "https://cpzeyaushlm.agikol.xyz/",
-  "install_type": "hoilroi_agikol",
+  "install_type": "agikol",
   "subdomain_slug": "cpzeyaushlm",
   "opaque_slug": true,
   "site": "agikol.xyz",
@@ -10,5 +10,6 @@
   "github_primary_doc": "LICENSE.MD",
   "batch": "fix_wave_empty",
   "repo": "Optitex-Full-Setup",
-  "owner": "BackerBarrier34"
+  "owner": "BackerBarrier34",
+  "slug": "cpzeyaushlm"
 }
